@@ -1,0 +1,26 @@
+# VoxShift Video — Python Dependencies
+# Install with:   pip install -r requirements.txt
+
+# Audio effects engine (includes PitchShift, Reverb, Chorus, etc.)
+pedalboard>=0.9.0
+
+# FFmpeg auto-download (no manual ffmpeg install needed)
+imageio-ffmpeg>=0.4.9
+
+# Array processing
+numpy>=1.24.0
+
+# Modern GUI
+customtkinter>=5.2.0
+
+# Thumbnail / image handling
+Pillow>=10.0.0
+
+# Optional: live preview playback
+sounddevice>=0.4.6
+
+# Optional: drag-and-drop file support
+# tkinterdnd2>=0.3.0
+
+# Build standalone .exe (optional)
+# pyinstaller>=6.0.0
